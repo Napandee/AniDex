@@ -11,7 +11,7 @@ authlib==1.9.1
 itsdangerous==2.2.0
 bcrypt==5.0.0
 cryptography==50.0.2
-pyotp==2.10.0
+pyotp==2.12.3
 qrcode==8.2
 mcp==2.3.0
 pywebpush==2.5.0
